@@ -3,6 +3,7 @@ import express from "express";
 import mongoose from "mongoose";
 import Hello from "./Hello";
 import Lab5 from "./Lab5/index";
+import Lab6 from "./Lab6/index";
 import cors from "cors";
 import UserRoutes from "./Kambaz/Users/routes";
 import session from "express-session";
@@ -41,6 +42,7 @@ app.use(session(sessionOptions));
 app.use(express.json());
 
 Lab5(app);
+Lab6(app);
 Hello(app);
 UserRoutes(app);
 CourseRoutes(app);
